@@ -4,7 +4,7 @@ An interactive one-page Power BI dashboard built to analyze sales, profit, regio
 
 ## Dashboard Preview
 
-![Sales Data Analysis Dashboard](dashboard.png)
+![Sales Data Analysis Dashboard]
 
 ## Dataset & Tools
 - Power BI Desktop
